@@ -9099,5 +9099,192 @@
         "change_1m_bp": -33.7
       }
     }
+  },
+  {
+    "updated_at": "2026-12-04T07:46:47+11:00",
+    "markets": {
+      "sp500": {
+        "name": "S&P 500",
+        "value": 7399.939941,
+        "unit": "index",
+        "observation_date": "2026-12-03",
+        "change_1d": -0.02,
+        "change_1w": 3.02,
+        "change_1m": -1.88,
+        "source": "Yahoo Finance",
+        "source_url": "https://finance.yahoo.com/quote/^GSPC",
+        "status": "ok"
+      },
+      "nasdaq": {
+        "name": "Nasdaq Composite",
+        "value": 24751.576172,
+        "unit": "index",
+        "observation_date": "2026-12-03",
+        "change_1d": 0.25,
+        "change_1w": 4.94,
+        "change_1m": -1.64,
+        "source": "Yahoo Finance",
+        "source_url": "https://finance.yahoo.com/quote/^IXIC",
+        "status": "ok"
+      },
+      "asx200": {
+        "name": "S&P/ASX 200",
+        "value": 9121.599609,
+        "unit": "index",
+        "observation_date": "2026-12-03",
+        "change_1d": 0.61,
+        "change_1w": 4.08,
+        "change_1m": 2.64,
+        "source": "Yahoo Finance",
+        "source_url": "https://finance.yahoo.com/quote/^AXJO",
+        "status": "ok"
+      },
+      "audusd": {
+        "name": "AUD/USD",
+        "value": 0.662603,
+        "unit": "USD",
+        "observation_date": "2026-12-03",
+        "change_1d": 0.05,
+        "change_1w": -0.03,
+        "change_1m": -5.34,
+        "source": "Yahoo Finance",
+        "source_url": "https://finance.yahoo.com/quote/AUDUSD=X",
+        "status": "ok"
+      },
+      "eurusd": {
+        "name": "EUR/USD",
+        "value": 1.081432,
+        "unit": "USD",
+        "observation_date": "2026-12-03",
+        "change_1d": -0.41,
+        "change_1w": -1.42,
+        "change_1m": -3.38,
+        "source": "Yahoo Finance",
+        "source_url": "https://finance.yahoo.com/quote/EURUSD=X",
+        "status": "ok"
+      },
+      "usdjpy": {
+        "name": "USD/JPY",
+        "value": 160.820007,
+        "unit": "JPY",
+        "observation_date": "2026-12-03",
+        "change_1d": 0.07,
+        "change_1w": 1.01,
+        "change_1m": 1.84,
+        "source": "Yahoo Finance",
+        "source_url": "https://finance.yahoo.com/quote/JPY=X",
+        "status": "ok"
+      },
+      "gold": {
+        "name": "Gold",
+        "value": 3772.899902,
+        "unit": "USD/oz",
+        "observation_date": "2026-12-03",
+        "change_1d": 2.54,
+        "change_1w": 6.71,
+        "change_1m": -4.96,
+        "source": "Yahoo Finance",
+        "source_url": "https://finance.yahoo.com/quote/GC=F",
+        "status": "ok"
+      },
+      "wti": {
+        "name": "WTI crude",
+        "value": 84.199997,
+        "unit": "USD/bbl",
+        "observation_date": "2026-12-03",
+        "change_1d": -3.21,
+        "change_1w": 0.62,
+        "change_1m": -12.71,
+        "source": "Yahoo Finance",
+        "source_url": "https://finance.yahoo.com/quote/CL=F",
+        "status": "ok"
+      },
+      "brent": {
+        "name": "Brent crude",
+        "value": 90.029999,
+        "unit": "USD/bbl",
+        "observation_date": "2026-12-03",
+        "change_1d": -5.56,
+        "change_1w": -4.84,
+        "change_1m": -14.07,
+        "source": "Yahoo Finance",
+        "source_url": "https://finance.yahoo.com/quote/BZ=F",
+        "status": "ok"
+      },
+      "copper": {
+        "name": "Copper",
+        "value": 5.691,
+        "unit": "USD/lb",
+        "observation_date": "2026-12-03",
+        "change_1d": 1.83,
+        "change_1w": 6.72,
+        "change_1m": -13.03,
+        "source": "Yahoo Finance",
+        "source_url": "https://finance.yahoo.com/quote/HG=F",
+        "status": "ok"
+      },
+      "us2y": {
+        "name": "US 2Y",
+        "value": 4.74,
+        "unit": "%",
+        "observation_date": "2026-11-30",
+        "change_1d": 1.07,
+        "change_1w": 2.38,
+        "change_1m": 0.85,
+        "source": "U.S. Department of the Treasury",
+        "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+        "status": "stale",
+        "change_1d_bp": 5.0,
+        "change_1w_bp": 11.0,
+        "change_1m_bp": 4.0,
+        "update_error": "404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026"
+      },
+      "us10y": {
+        "name": "US 10Y",
+        "value": 4.93,
+        "unit": "%",
+        "observation_date": "2026-11-30",
+        "change_1d": -0.2,
+        "change_1w": 0.2,
+        "change_1m": -1.2,
+        "source": "U.S. Department of the Treasury",
+        "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+        "status": "stale",
+        "change_1d_bp": -1.0,
+        "change_1w_bp": 1.0,
+        "change_1m_bp": -6.0,
+        "update_error": "404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026"
+      },
+      "au2y": {
+        "name": "AU 2Y",
+        "value": 4.586,
+        "unit": "%",
+        "observation_date": "2026-11-25",
+        "change_1d": 0.13,
+        "change_1w": -4.72,
+        "change_1m": -5.83,
+        "source": "Reserve Bank of Australia — F2",
+        "source_url": "https://www.rba.gov.au/statistics/tables/",
+        "status": "ok",
+        "change_1d_bp": 0.6,
+        "change_1w_bp": -22.7,
+        "change_1m_bp": -28.4
+      },
+      "au10y": {
+        "name": "AU 10Y",
+        "value": 4.823,
+        "unit": "%",
+        "observation_date": "2026-11-25",
+        "change_1d": -0.5,
+        "change_1w": -5.06,
+        "change_1m": -6.53,
+        "source": "Reserve Bank of Australia — F2",
+        "source_url": "https://www.rba.gov.au/statistics/tables/",
+        "status": "ok",
+        "change_1d_bp": -2.4,
+        "change_1w_bp": -25.7,
+        "change_1m_bp": -33.7
+      }
+    }
   }
 ]
