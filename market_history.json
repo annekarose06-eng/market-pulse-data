@@ -11321,5 +11321,190 @@
         "change_1m_bp": -24.1
       }
     }
+  },
+  {
+    "updated_at": "2026-12-21T10:58:54+11:00",
+    "markets": {
+      "sp500": {
+        "name": "S&P 500",
+        "value": 7301.330078,
+        "unit": "index",
+        "observation_date": "2026-12-18",
+        "change_1d": 1.46,
+        "change_1w": 3.33,
+        "change_1m": -0.53,
+        "source": "Yahoo Finance",
+        "source_url": "https://finance.yahoo.com/quote/^GSPC",
+        "status": "ok"
+      },
+      "nasdaq": {
+        "name": "Nasdaq Composite",
+        "value": 24888.179688,
+        "unit": "index",
+        "observation_date": "2026-12-18",
+        "change_1d": 1.92,
+        "change_1w": 5.51,
+        "change_1m": 2.3,
+        "source": "Yahoo Finance",
+        "source_url": "https://finance.yahoo.com/quote/^IXIC",
+        "status": "ok"
+      },
+      "asx200": {
+        "name": "S&P/ASX 200",
+        "value": 8858.400391,
+        "unit": "index",
+        "observation_date": "2026-12-21",
+        "change_1d": 0.8,
+        "change_1w": -0.08,
+        "change_1m": 1.47,
+        "source": "Yahoo Finance",
+        "source_url": "https://finance.yahoo.com/quote/^AXJO",
+        "status": "ok"
+      },
+      "audusd": {
+        "name": "AUD/USD",
+        "value": 0.64658,
+        "unit": "USD",
+        "observation_date": "2026-12-20",
+        "change_1d": 0.31,
+        "change_1w": -0.88,
+        "change_1m": -3.68,
+        "source": "Yahoo Finance",
+        "source_url": "https://finance.yahoo.com/quote/AUDUSD=X",
+        "status": "ok"
+      },
+      "eurusd": {
+        "name": "EUR/USD",
+        "value": 1.068262,
+        "unit": "USD",
+        "observation_date": "2026-12-20",
+        "change_1d": -0.45,
+        "change_1w": -0.95,
+        "change_1m": -2.64,
+        "source": "Yahoo Finance",
+        "source_url": "https://finance.yahoo.com/quote/EURUSD=X",
+        "status": "ok"
+      },
+      "usdjpy": {
+        "name": "USD/JPY",
+        "value": 161.697006,
+        "unit": "JPY",
+        "observation_date": "2026-12-20",
+        "change_1d": 0.12,
+        "change_1w": 0.18,
+        "change_1m": 1.45,
+        "source": "Yahoo Finance",
+        "source_url": "https://finance.yahoo.com/quote/JPY=X",
+        "status": "ok"
+      },
+      "gold": {
+        "name": "Gold",
+        "value": 3690.199951,
+        "unit": "USD/oz",
+        "observation_date": "2026-12-20",
+        "change_1d": 0.33,
+        "change_1w": 0.02,
+        "change_1m": -1.38,
+        "source": "Yahoo Finance",
+        "source_url": "https://finance.yahoo.com/quote/GC=F",
+        "status": "ok"
+      },
+      "wti": {
+        "name": "WTI crude",
+        "value": 81.110001,
+        "unit": "USD/bbl",
+        "observation_date": "2026-12-20",
+        "change_1d": -0.17,
+        "change_1w": 4.63,
+        "change_1m": -2.58,
+        "source": "Yahoo Finance",
+        "source_url": "https://finance.yahoo.com/quote/CL=F",
+        "status": "ok"
+      },
+      "brent": {
+        "name": "Brent crude",
+        "value": 88.290001,
+        "unit": "USD/bbl",
+        "observation_date": "2026-12-20",
+        "change_1d": -1.92,
+        "change_1w": 4.14,
+        "change_1m": -3.98,
+        "source": "Yahoo Finance",
+        "source_url": "https://finance.yahoo.com/quote/BZ=F",
+        "status": "ok"
+      },
+      "copper": {
+        "name": "Copper",
+        "value": 5.487,
+        "unit": "USD/lb",
+        "observation_date": "2026-12-20",
+        "change_1d": 1.93,
+        "change_1w": 4.81,
+        "change_1m": -3.05,
+        "source": "Yahoo Finance",
+        "source_url": "https://finance.yahoo.com/quote/HG=F",
+        "status": "ok"
+      },
+      "us2y": {
+        "name": "US 2Y",
+        "value": 4.81,
+        "unit": "%",
+        "observation_date": "2026-12-18",
+        "change_1d": 0.0,
+        "change_1w": 1.48,
+        "change_1m": 0.21,
+        "source": "U.S. Department of the Treasury",
+        "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+        "status": "ok",
+        "change_1d_bp": 0.0,
+        "change_1w_bp": 7.0,
+        "change_1m_bp": 1.0
+      },
+      "us10y": {
+        "name": "US 10Y",
+        "value": 4.98,
+        "unit": "%",
+        "observation_date": "2026-12-18",
+        "change_1d": -0.2,
+        "change_1w": 2.05,
+        "change_1m": -2.35,
+        "source": "U.S. Department of the Treasury",
+        "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+        "status": "ok",
+        "change_1d_bp": -1.0,
+        "change_1w_bp": 10.0,
+        "change_1m_bp": -12.0
+      },
+      "au2y": {
+        "name": "AU 2Y",
+        "value": 4.465,
+        "unit": "%",
+        "observation_date": "2026-12-16",
+        "change_1d": 0.09,
+        "change_1w": -1.76,
+        "change_1m": -8.03,
+        "source": "Reserve Bank of Australia — F2",
+        "source_url": "https://www.rba.gov.au/statistics/tables/",
+        "status": "ok",
+        "change_1d_bp": 0.4,
+        "change_1w_bp": -8.0,
+        "change_1m_bp": -39.0
+      },
+      "au10y": {
+        "name": "AU 10Y",
+        "value": 4.668,
+        "unit": "%",
+        "observation_date": "2026-12-16",
+        "change_1d": 0.0,
+        "change_1w": -1.97,
+        "change_1m": -9.09,
+        "source": "Reserve Bank of Australia — F2",
+        "source_url": "https://www.rba.gov.au/statistics/tables/",
+        "status": "ok",
+        "change_1d_bp": 0.0,
+        "change_1w_bp": -9.4,
+        "change_1m_bp": -46.7
+      }
+    }
   }
 ]
