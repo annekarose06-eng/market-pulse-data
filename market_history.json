@@ -12986,5 +12986,192 @@
         "change_1m_bp": -8.8
       }
     }
+  },
+  {
+    "updated_at": "2027-01-01T12:43:44+11:00",
+    "markets": {
+      "sp500": {
+        "name": "S&P 500",
+        "value": 7265.609863,
+        "unit": "index",
+        "observation_date": "2026-12-31",
+        "change_1d": -0.9,
+        "change_1w": -1.53,
+        "change_1m": -1.08,
+        "source": "Yahoo Finance",
+        "source_url": "https://finance.yahoo.com/quote/^GSPC",
+        "status": "ok"
+      },
+      "nasdaq": {
+        "name": "Nasdaq Composite",
+        "value": 24493.167969,
+        "unit": "index",
+        "observation_date": "2026-12-31",
+        "change_1d": -0.96,
+        "change_1w": -2.14,
+        "change_1m": 0.06,
+        "source": "Yahoo Finance",
+        "source_url": "https://finance.yahoo.com/quote/^IXIC",
+        "status": "ok"
+      },
+      "asx200": {
+        "name": "S&P/ASX 200",
+        "value": 8994.5,
+        "unit": "index",
+        "observation_date": "2026-12-31",
+        "change_1d": -0.9,
+        "change_1w": 1.17,
+        "change_1m": 1.82,
+        "source": "Yahoo Finance",
+        "source_url": "https://finance.yahoo.com/quote/^AXJO",
+        "status": "ok"
+      },
+      "audusd": {
+        "name": "AUD/USD",
+        "value": 0.647794,
+        "unit": "USD",
+        "observation_date": "2027-01-01",
+        "change_1d": 0.1,
+        "change_1w": -0.39,
+        "change_1m": -2.05,
+        "source": "Yahoo Finance",
+        "source_url": "https://finance.yahoo.com/quote/AUDUSD=X",
+        "status": "ok"
+      },
+      "eurusd": {
+        "name": "EUR/USD",
+        "value": 1.059715,
+        "unit": "USD",
+        "observation_date": "2026-12-31",
+        "change_1d": -0.3,
+        "change_1w": -0.99,
+        "change_1m": -3.07,
+        "source": "Yahoo Finance",
+        "source_url": "https://finance.yahoo.com/quote/EURUSD=X",
+        "status": "ok"
+      },
+      "usdjpy": {
+        "name": "USD/JPY",
+        "value": 162.427002,
+        "unit": "JPY",
+        "observation_date": "2026-12-31",
+        "change_1d": -0.19,
+        "change_1w": 0.51,
+        "change_1m": 1.8,
+        "source": "Yahoo Finance",
+        "source_url": "https://finance.yahoo.com/quote/JPY=X",
+        "status": "ok"
+      },
+      "gold": {
+        "name": "Gold",
+        "value": 3588.899902,
+        "unit": "USD/oz",
+        "observation_date": "2026-12-31",
+        "change_1d": 1.56,
+        "change_1w": -0.82,
+        "change_1m": -2.1,
+        "source": "Yahoo Finance",
+        "source_url": "https://finance.yahoo.com/quote/GC=F",
+        "status": "ok"
+      },
+      "wti": {
+        "name": "WTI crude",
+        "value": 80.639999,
+        "unit": "USD/bbl",
+        "observation_date": "2026-12-31",
+        "change_1d": 5.61,
+        "change_1w": -0.8,
+        "change_1m": -2.14,
+        "source": "Yahoo Finance",
+        "source_url": "https://finance.yahoo.com/quote/CL=F",
+        "status": "ok"
+      },
+      "brent": {
+        "name": "Brent crude",
+        "value": 90.260002,
+        "unit": "USD/bbl",
+        "observation_date": "2026-12-31",
+        "change_1d": 3.71,
+        "change_1w": -0.43,
+        "change_1m": -5.64,
+        "source": "Yahoo Finance",
+        "source_url": "https://finance.yahoo.com/quote/BZ=F",
+        "status": "ok"
+      },
+      "copper": {
+        "name": "Copper",
+        "value": 6.026,
+        "unit": "USD/lb",
+        "observation_date": "2026-12-31",
+        "change_1d": 10.92,
+        "change_1w": 11.37,
+        "change_1m": 10.33,
+        "source": "Yahoo Finance",
+        "source_url": "https://finance.yahoo.com/quote/HG=F",
+        "status": "ok"
+      },
+      "us2y": {
+        "name": "US 2Y",
+        "value": 4.83,
+        "unit": "%",
+        "observation_date": "2026-12-30",
+        "change_1d": -0.41,
+        "change_1w": -0.41,
+        "change_1m": 2.99,
+        "source": "U.S. Department of the Treasury",
+        "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+        "status": "stale",
+        "change_1d_bp": -2.0,
+        "change_1w_bp": -2.0,
+        "change_1m_bp": 14.0,
+        "update_error": "404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2027"
+      },
+      "us10y": {
+        "name": "US 10Y",
+        "value": 5.06,
+        "unit": "%",
+        "observation_date": "2026-12-30",
+        "change_1d": -0.2,
+        "change_1w": 0.8,
+        "change_1m": 2.43,
+        "source": "U.S. Department of the Treasury",
+        "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+        "status": "stale",
+        "change_1d_bp": -1.0,
+        "change_1w_bp": 4.0,
+        "change_1m_bp": 12.0,
+        "update_error": "404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2027"
+      },
+      "au2y": {
+        "name": "AU 2Y",
+        "value": 4.583,
+        "unit": "%",
+        "observation_date": "2026-12-23",
+        "change_1d": 0.75,
+        "change_1w": 2.64,
+        "change_1m": -0.56,
+        "source": "Reserve Bank of Australia — F2",
+        "source_url": "https://www.rba.gov.au/statistics/tables/",
+        "status": "ok",
+        "change_1d_bp": 3.4,
+        "change_1w_bp": 11.8,
+        "change_1m_bp": -2.6
+      },
+      "au10y": {
+        "name": "AU 10Y",
+        "value": 4.823,
+        "unit": "%",
+        "observation_date": "2026-12-23",
+        "change_1d": 0.63,
+        "change_1w": 3.32,
+        "change_1m": -1.79,
+        "source": "Reserve Bank of Australia — F2",
+        "source_url": "https://www.rba.gov.au/statistics/tables/",
+        "status": "ok",
+        "change_1d_bp": 3.0,
+        "change_1w_bp": 15.5,
+        "change_1m_bp": -8.8
+      }
+    }
   }
 ]
